@@ -1,6 +1,6 @@
 # ChatGPT Message Counter Extension Wiki
 
-Welcome to the official wiki for the ChatGPT Message Counter Extension for Safari! This extension is designed to enhance your ChatGPT experience by providing insights into your messaging activity.
+Welcome to the official wiki for the ChatGPT Message Counter Extension for Safari. This tool is designed to help you monitor your ChatGPT usage by tracking your message count, providing a straightforward way to understand when you might reach the message cap.
 
 ## Features
 
